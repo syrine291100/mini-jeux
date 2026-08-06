@@ -1,51 +1,86 @@
+# Mini-jeux Python 🎮
 
-# Mini-jeux (Python)
+Collection de mini-jeux développés avec **Python et Pygame** dans le cadre d’un projet d’apprentissage orienté logique, programmation événementielle et gestion d’état.
 
-Petite collection de **mini-jeux** pour pratiquer Python (structures, boucles, I/O).
+## Fonctionnalités
 
-🔧 Prérequis
+- menu central pour lancer les jeux ;
+- navigation au clavier ;
+- plusieurs niveaux de difficulté selon les jeux ;
+- sauvegarde locale des meilleurs scores dans `best_scores.json` ;
+- collection de jeux indépendants regroupés dans le package `mini_games`.
 
-Python 3.10+
+## Jeux inclus
 
-(si un jeu utilise une lib externe) pip install <lib> — ex. pygame
+- Pong
+- Snake
+- Casse-briques
+- Morpion
+- Devinez le nombre
+- Memory
+- Taquin
+- Whack-a-Mole
+- Flappy
+- Simon Says
+- Reaction Timer
+- Quiz de mathématiques
+- Pendu
+- Sudoku
+- 2048
+- écran des meilleurs scores
 
-▶️ Lancer avec le menu
+## Stack
+
+- Python 3.10+
+- Pygame
+- JSON pour la persistance locale des scores
+
+## Installation
+
+```bash
+git clone https://github.com/syrine291100/mini-jeux.git
+cd mini-jeux
 python -m venv .venv
-# Windows
+```
+
+### Windows
+
+```bash
 .venv\Scripts\activate
-# macOS/Linux
-source .venv/bin/activate
+pip install -r requirements.txt
 python main.py
+```
 
-▶️ Lancer un jeu directement
-python snake.py
-python "tic-tac-toe.py"   # guillemets recommandés sur Windows
+### macOS / Linux
 
-🎮 Jeux inclus
-Jeu	Fichier
-2048	game_2048.py
-Breakout	breackout.py (orthographe actuelle du fichier)
-Flappy	flappy.py
-Devine le nombre	guess_number.py
-High scores (utilitaire)	high_scores.py
-Quiz de math	math_quiz.py
-Memory	memory.py
-Pendu	pendu.py
-Pong	pong.py
-Réaction (timer)	reaction_timer.py
-Simon Says	simon_says.py
-Taquin / Sliding puzzle	slidding_puzzle.py
-Snake	snake.py
-Sudoku	sudoku.py
-Tic-Tac-Toe (morpion)	tic-tac-toe.py
-Whack-a-Mole	whack_a_mole.py
+```bash
+source .venv/bin/activate
+pip install -r requirements.txt
+python main.py
+```
 
-Dossier test/ : utilitaires/tests éventuels.
+## Commandes du menu
 
-✅ TODO
+- `↑` / `↓` ou `W` / `S` : naviguer ;
+- `Entrée` : lancer le jeu sélectionné ;
+- `Q` : quitter.
 
-Renommer plus tard breackout.py → breakout.py et slidding_puzzle.py → sliding_puzzle.py
+## Structure
 
-Ajouter requirements.txt si certains jeux utilisent pygame/autres
+```text
+mini-jeux/
+├── main.py
+├── best_scores.json
+├── requirements.txt
+└── mini_games/
+    ├── pong.py
+    ├── snake.py
+    ├── flappy.py
+    ├── sudoku.py
+    ├── game_2048.py
+    └── ...
+```
 
-Centraliser les scores (high_scores.py) + petits tests (pytest)
+## Statut
+
+Projet d’apprentissage fonctionnel. L’objectif est de montrer la mise en pratique de Python et Pygame sur plusieurs mécaniques de jeu simples plutôt que de proposer un produit destiné à la production.
